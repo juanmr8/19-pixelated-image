@@ -35,7 +35,7 @@ An image that starts heavily pixelated (like retro video game graphics) and prog
 ### 1. Read the Theory (10 min)
 Start with [`shaders/README.md`](shaders/README.md) - don't skip this! It explains:
 - How shaders work
-- The graphics pipeline  
+- The graphics pipeline
 - UV coordinates
 - The pixelation math
 
@@ -58,7 +58,7 @@ Then open http://localhost:3000
 1. Calculate number of blocks
 2. Convert UVs to block space
 3. Get block index (the key step!)
-4. Convert back to UV space  
+4. Convert back to UV space
 5. Sample the texture
 
 ### In `components/pixelated-image-scene.tsx` (3 TODOs)
